@@ -26,3 +26,11 @@ Run the compiled program:
 
 The program displays a welcome message, greets the developer,
 and calculates the sum of two numbers.
+
+## Project Structure
+
+```text
+student-portal/
+├── main.cpp
+├── README.md
+└── .gitignore
