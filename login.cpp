@@ -8,4 +8,9 @@ int main(){
 cout << "Enter username: ";
 cin >> username;
 
+if (username.empty()) {
+    cout << "Error: Username cannot be empty." << endl;
+    return 1;
+}
+
 }
