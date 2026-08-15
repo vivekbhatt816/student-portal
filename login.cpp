@@ -13,4 +13,16 @@ if (username.empty()) {
     return 1;
 }
 
+string password;
+
+cout << "Enter password: ";
+cin >> password;
+
+if (password.length() < 6) {
+    cout << "Error: Password must be at least 6 characters." << endl;
+    return 1;
+}
+
+return 1;
+
 }
