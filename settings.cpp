@@ -2,6 +2,21 @@
 #include <string>
 using namespace std;
 
+bool validateSettings(const string& language,
+                      const string& theme) {
+    if (language.empty()) {
+        cout << "Error: Language cannot be empty." << endl;
+        return false;
+    }
+
+    if (theme != "Light" && theme != "Dark") {
+        cout << "Error: Theme must be Light or Dark." << endl;
+        return false;
+    }
+
+    return true;
+}
+
 void displaySettings(const string& language,
                      const string& theme,
                      bool notifications) {
@@ -9,20 +24,17 @@ void displaySettings(const string& language,
     cout << "Language: " << language << endl;
     cout << "Theme: " << theme << endl;
     cout << "Notifications: "
-         << (notifications ? "Enabled" : "Disabled") << endl;}
+         << (notifications ? "Enabled" : "Disabled") << endl;
+}
 
 int main() {
-    cout << "===== Student Settings =====" << endl;
-
     string language = "English";
     string theme = "Light";
     bool notifications = true;
 
-    cout << "===== Student Settings =====" << endl;
-    cout << "Language: " << language << endl;
-    cout << "Theme: " << theme << endl;
-    cout << "Notifications: "
-         << (notifications ? "Enabled" : "Disabled") << endl;
+    if (!validateSettings(language, theme)) {
+        return 1;
+    }
 
     displaySettings(language, theme, notifications);
 
