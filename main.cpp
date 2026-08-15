@@ -14,15 +14,23 @@ int addNumbers(int a, int b) {
     return a + b;
 }
 
+int multiplyNumbers(int a, int b) {
+    return a * b;
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
 
     int num1 = 5;
     int num2 = 10;
-    int result = addNumbers(num1, num2);
+    int resultAdd = addNumbers(num1, num2);
+    int resultMul = multiplyNumbers(5, 3);
 
-    std::cout << "The sum of " << num1 << " and " << num2 << " is: " << result << std::endl;
+    
+
+    std::cout << "The sum of " << num1 << " and " << num2 << " is: " << resultAdd << std::endl;
+    std::cout << "The multiplication of " << num1 << " and " << num2 << " is: " << resultMul << endl;
     std::cout << "Program finished successfully." << std::endl;
 
     return 0;
