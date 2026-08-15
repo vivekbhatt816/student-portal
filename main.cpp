@@ -35,7 +35,7 @@ int main() {
     
 
     std::cout << "The sum of " << num1 << " and " << num2 << " is: " << resultAdd << std::endl;
-    std::cout << "The multiplication of " << num1 << " and " << num2 << " is: " << resultMul << endl;
+    std::cout << "The multiplication of " << num1 << " and " << num2 << " is: " << resultMul << std::endl;
     std::cout << "The subtraction of " << num1 << " and " << num2 << " is: " << resultSub << std::endl;
     std::cout << "Program finished successfully." << std::endl;
 
