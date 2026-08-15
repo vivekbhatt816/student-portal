@@ -15,6 +15,25 @@ void displayProfile(const StudentProfile& student) {
     cout << "Course: " << student.course << endl;
 }
 
+bool isValidProfile(const StudentProfile& student) { //display the profile
+    if (student.name.empty()) {
+        cout << "Error: Student name cannot be empty." << endl;
+        return false;
+    }
+
+    if (student.age <= 0) {
+        cout << "Error: Age must be greater than zero." << endl;
+        return false;
+    }
+
+    if (student.course.empty()) {
+        cout << "Error: Course cannot be empty." << endl;
+        return false;
+    }
+
+    return true;
+}
+
 int main(){
 
 
