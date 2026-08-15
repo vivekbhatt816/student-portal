@@ -8,14 +8,14 @@ struct StudentProfile {
     string course;
 };
 
-void displayProfile(const StudentProfile& student) {
+void displayProfile(const StudentProfile& student) { //displaying the profile
     cout << "Student Profile" << endl;
     cout << "Name: " << student.name << endl;
     cout << "Age: " << student.age << endl;
     cout << "Course: " << student.course << endl;
 }
 
-bool isValidProfile(const StudentProfile& student) { //display the profile
+bool isValidProfile(const StudentProfile& student) {  //checks the validity
     if (student.name.empty()) {
         cout << "Error: Student name cannot be empty." << endl;
         return false;
