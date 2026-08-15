@@ -2,6 +2,15 @@
 #include <string>
 using namespace std;
 
+void displaySettings(const string& language,
+                     const string& theme,
+                     bool notifications) {
+    cout << "===== Student Settings =====" << endl;
+    cout << "Language: " << language << endl;
+    cout << "Theme: " << theme << endl;
+    cout << "Notifications: "
+         << (notifications ? "Enabled" : "Disabled") << endl;}
+
 int main() {
     cout << "===== Student Settings =====" << endl;
 
