@@ -24,5 +24,7 @@ int main() {
     cout << "Notifications: "
          << (notifications ? "Enabled" : "Disabled") << endl;
 
+    displaySettings(language, theme, notifications);
+
     return 0;
 }
