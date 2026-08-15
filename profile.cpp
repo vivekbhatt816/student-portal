@@ -35,6 +35,26 @@ bool isValidProfile(const StudentProfile& student) {  //checks the validity
 }
 
 int main(){
+     StudentProfile student;
+
+    cout << "Enter student name: ";
+    getline(cin, student.name);
+
+    cout << "Enter student age: ";
+    cin >> student.age;
+
+    cin.ignore();
+
+    cout << "Enter student course: ";
+    getline(cin, student.course);
+
+    if (!isValidProfile(student)) {
+        return 1;
+    }
+
+    cout << endl;
+
+    displayProfile(student);
 
 
 return 0;
