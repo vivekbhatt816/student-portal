@@ -12,6 +12,7 @@ int main() {
 
     cout << "========================================" << endl;
     cout << "          STUDENT DASHBOARD             " << endl;
+    cout << "Welcome to the dashboard portal " << endl;
     cout << "========================================" << endl;
 
     cout << "Student Name       : " << studentName << endl;
