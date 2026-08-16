@@ -11,7 +11,7 @@ int main() {
     int choice;
 
     cout << "========================================" << endl;
-    cout << "          STUDENT DASHBOARD             " << endl;
+    cout << "          FEATURE DASHBOARD             " << endl;
     cout << "Welcome to the dashboard portal " << endl;
     cout << "========================================" << endl;
 
