@@ -34,3 +34,7 @@ student-portal/
 ├── main.cpp
 ├── README.md
 └── .gitignore
+
+## Recovery Exercise
+
+This section demonstrates Git reflog recovery.
