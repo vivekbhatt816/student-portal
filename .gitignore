@@ -1,2 +1,7 @@
 *.o
 *.out
+build/
+.vscode/
+.DS_Store
+dashboard
+settings
